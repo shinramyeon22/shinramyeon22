@@ -127,19 +127,6 @@ Web-based pet record management system, deployed live on InfinityFree.
 
 <br>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shinramyeon22&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=shinramyeon22&theme=radical&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shinramyeon22&layout=compact&theme=radical&hide_border=true" width="48%"/>
-
-</div>
-
-<br>
-
 ## 🤝 Let's Connect
 
 <div align="center">
