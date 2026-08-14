@@ -112,16 +112,7 @@ Full-scale product management platform — led as **Project Lead / Scrum Master*
 `React 18` `Vite` `Supabase` `PostgreSQL`
 
 </td>
-<td width="50%" valign="top">
 
-### 🐾 [PetRecord](https://github.com/shinramyeon22/PetRecord)
-Web-based pet record management system, deployed live on InfinityFree.
-- Organized record-keeping interface
-- Lightweight PHP-based deployment
-
-`PHP` `HTML` `CSS`
-
-</td>
 </tr>
 </table>
 
