@@ -1,138 +1,122 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=200&section=header&text=Hi%20there,%20I'm%20Claryss%20%F0%9F%91%8B&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Full%20Stack%20Developer%20%7C%20CS%20Student&descAlignY=58&descSize=18" width="100%"/>
-
-<a href="https://www.linkedin.com/in/claryss-mae-pangasian-b4071833b">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:claryssmaep@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/shinramyeon22">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+ 
+<sub>HI, I AM</sub>
+ 
+# Claryss Mae
+ 
+**Full-Stack Developer** · Rodriguez, Rizal, Philippines · Remote
+ 
+🟢 *Open to work*
+ 
+### Software that solves real problems
+ 
+[**Hire Me ↗**](mailto:claryssmaep@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**View My Work ↘**](#selected-work) &nbsp;&nbsp;·&nbsp;&nbsp; [**Download Resume ↓**](https://claryssmaepangasian-cv.vercel.app/resume.pdf) &nbsp;&nbsp;·&nbsp;&nbsp; [**Portfolio ↗**](https://claryssmaepangasian-cv.vercel.app/)
+ 
 </div>
-
+ 
+---
+ 
+<p align="center"><b>Full-Stack Development ✦ 3 Major Projects ✦ React &amp; Firebase ✦</b></p>
+ 
+---
+ 
+<sub>ABOUT ME</sub>
+ 
+## Hey there, I'm *Claryss Mae Pangasian*
+ 
+A full-stack developer focused on building practical web applications with React, Firebase, Supabase, and PostgreSQL. I enjoy turning real operational problems into reliable, accessible, and easy-to-use systems.
+ 
+<p>
+<img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=white" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS-111111?style=flat-square&logo=css&logoColor=white" alt="CSS"/>
+<img src="https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Figma-111111?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+</p>
+ 
 <br>
-
-## About Me
-
-```yaml
-name: Claryss Mae Pangasian
-location: Rodriguez, Rizal, Philippines
-role: Web Developer · Full Stack Developer
-education: BS Computer Science, New Era University (2023 - 2027)
-currently: Looking for an OJT / Internship as a Web Developer & Full Stack Developer
-focus: Building role-based, full-stack web apps with React, Firebase & Supabase
-```
-
-- 🎓 Fourth-year Computer Science student at **New Era University**
-- 💻 Experienced in building **full-stack**, **authentication-driven**, and **role-based** web applications
-- 🚀 Shipped 4+ real projects — from university systems to team-led product management platforms
-- 🧠 Currently sharpening my skills in React, TypeScript, Firebase, and Supabase
-- 🌱 Actively seeking an **OJT / internship** to apply my skills in a real-world dev team
-- 📫 Reach me at **claryssmaep@gmail.com**
-
+ 
+<sub>FEATURED PROJECTS</sub>
+ 
+## Selected Work
+ 
+### [NEU MOA Monitoring ↗](https://gen-lang-client-0632857640.web.app/login)
+Monitors, maintains, and audits Memoranda of Agreement for New Era University, with `@neu.edu.ph` sign-in, role-based access, and change history.
+ 
+`React` `Vite` `Firebase` `Google Auth` &nbsp;·&nbsp; [Source code](https://github.com/shinramyeon22/NEU-MOA-APP)
+ 
+### [NEU Library Session Tracker ↗](https://winged-app-479223-g2.web.app/login)
+Digital library visit logging and research session tracking for students and administrators.
+ 
+`React` `TypeScript` `Vite` `Firebase` &nbsp;·&nbsp; [Source code](https://github.com/shinramyeon22/NEU-LIBRARY)
+ 
+### [Calyxia Product Management ↗](https://calyxia-product-management-system-gamma.vercel.app/login)
+Product management platform with role-based access, CRUD tools, authentication, and an admin dashboard.
+ 
+`React 18` `Vite` `Supabase` `PostgreSQL` &nbsp;·&nbsp; [Source code](https://github.com/shinramyeon22/Calyxia_Product-Management-System)
+ 
 <br>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-**Frameworks & Libraries**
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-
-**Backend & Databases**
-
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-**Tools & Platforms**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-
-</div>
-
-<br>
-
-## 🚀 Featured Projects
-
+ 
+<sub>SERVICES</sub>
+ 
+## How I Can Help Your Team
+ 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 📄 [NEU MOA Tracker](https://github.com/shinramyeon22/NEU-MOA-APP)
-Web app for New Era University to monitor, maintain, and audit Memoranda of Agreement.
-- Google Sign-In restricted to `@neu.edu.ph`
-- Role-based access control (Admin / Maintainer / Viewer)
-- Audit trail & change-history logging
-
-`React` `Vite` `Firebase` `Tailwind CSS`
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 [NEU Library Session Tracker](https://github.com/shinramyeon22/NEU-LIBRARY)
-Digital library visit-logging system for NEU students and admins.
-- Google Sign-In restricted to `@neu.edu.ph`
-- Role-based access control
-- Session tracking & audit logging
-
-`React` `TypeScript` `Vite` `Firebase`
-
-</td>
+<td width="50%" valign="top"><sub>01</sub><br><b>Full-Stack Development</b><br>Responsive web interfaces with secure APIs, authentication, and database integration.</td>
+<td width="50%" valign="top"><sub>02</sub><br><b>Software Engineering</b><br>Maintainable application logic, role-based access, data management, and audit trails.</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🌸 [Calyxia — Product Management System](https://github.com/shinramyeon22/Calyxia_Product-Management-System)
-Full-scale product management platform — led as **Project Lead / Scrum Master** for a 5-person team.
-- Role-based access control (RBAC)
-- Product CRUD + admin dashboard
-- PostgreSQL schema design via Supabase
-
-`React 18` `Vite` `Supabase` `PostgreSQL`
-
-</td>
-
+<td width="50%" valign="top"><sub>03</sub><br><b>UI/UX Design</b><br>Wireframes and clear interfaces designed around users.</td>
+<td width="50%" valign="top"><sub>04</sub><br><b>Testing &amp; Support</b><br>Finding bugs, improving speed and keeping systems running.</td>
 </tr>
 </table>
-
+ 
 <br>
-
-## 🤝 Let's Connect
-
+ 
+<sub>BACKGROUND</sub>
+ 
+## Experience & Education
+ 
+| | |
+|---|---|
+| **2023 – 2027** | **BS Computer Science**, New Era University<br>Software engineering, web development, databases, and project delivery. |
+| **Featured Project** | **Full-Stack Developer**<br>Built the MOA Monitoring and Library Session Tracker systems for university workflows. |
+| **Project Leadership** | **Project Lead / Scrum Master**<br>Led the 5-person Calyxia team through planning, development, and delivery. |
+| **Core Technologies** | **React & Firebase**<br>React, Vite, Firebase, Supabase, PostgreSQL, MySQL, Git, and Vercel. |
+ 
+<br>
+ 
+---
+ 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/claryss-mae-pangasian-b4071833b">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:claryssmaep@gmail.com">
-  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-💬 Open to **OJT / Internship** opportunities as a **Web Developer** or **Full Stack Developer**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:ec4899&height=100&section=footer" width="100%"/>
-
+ 
+**Let's Work Together ✦ Let's Work Together ✦**
+ 
+<sub>CONTACT ME</sub>
+ 
+## Start a Conversation
+ 
+Have a job opening or a project? Send me a message.<br>
+I'm looking for an **OJT / internship** as a Web or Full-Stack Developer.
+ 
+[**Send Message ↗**](mailto:claryssmaep@gmail.com)
+ 
+[GitHub](https://github.com/shinramyeon22) · [LinkedIn](https://www.linkedin.com/in/claryss-mae-pangasian-b4071833b) · [Email](mailto:claryssmaep@gmail.com)
+ 
+<sub>© Claryss Mae Pangasian</sub>
+ 
 </div>
+ 
