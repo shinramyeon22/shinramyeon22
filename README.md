@@ -56,28 +56,18 @@ Product management platform with role-based access, CRUD tools, authentication, 
 
 <br>
 
-<img src="./assets/services.svg" width="100%" alt="How I Can Help Your Team"/>
-
-<img src="./assets/service-list.svg" width="100%" alt="Full-Stack Development, Software Engineering, UI/UX Design, Testing and Support"/>
-
-<br>
-
 <img src="./assets/background.svg" width="100%" alt="Experience and Education"/>
 
 | | |
 |---|---|
 | **2023 – 2027** | **BS Computer Science**, New Era University<br>Software engineering, web development, databases, and project delivery. |
-| **Featured Project** | **Full-Stack Developer**<br>Built the MOA Monitoring and Library Session Tracker systems for university workflows. |
 | **Project Leadership** | **Project Lead / Scrum Master**<br>Led the 5-person Calyxia team through planning, development, and delivery. |
-| **Core Technologies** | **React & Firebase**<br>React, Vite, Firebase, Supabase, PostgreSQL, MySQL, Git, and Vercel. |
 
 <br>
 
 ---
 
 <div align="center">
-
-**Let's Work Together ✦ Let's Work Together ✦**
 
 <img src="./assets/contact.svg" width="100%" alt="Start a Conversation"/>
 
@@ -86,8 +76,6 @@ I'm looking for an **OJT / internship** as a Web or Full-Stack Developer.
 
 [**Send Message ↗**](mailto:claryssmaep@gmail.com)
 
-[GitHub](https://github.com/shinramyeon22) · [LinkedIn](https://www.linkedin.com/in/claryss-mae-pangasian-b4071833b) · [Email](mailto:claryssmaep@gmail.com)
-
-<sub>© Claryss Mae Pangasian</sub>
+[GitHub](https://github.com/shinramyeon22) · [LinkedIn](https://www.linkedin.com/in/claryss-mae-pangasian-b4071833b)
 
 </div>
