@@ -1,28 +1,16 @@
 <div align="center">
  
-<sub>HI, I AM</sub>
+<img src="./assets/hero.svg" width="100%" alt="Claryss Mae, Full-Stack Developer in Rodriguez, Rizal. Software that solves real problems. Open to work."/>
  
-# Claryss Mae
- 
-**Full-Stack Developer** · Rodriguez, Rizal, Philippines · Remote
- 
-🟢 *Open to work*
- 
-### Software that solves real problems
- 
-[**Hire Me ↗**](mailto:claryssmaep@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**View My Work ↘**](#selected-work) &nbsp;&nbsp;·&nbsp;&nbsp; [**Download Resume ↓**](https://claryssmaepangasian-cv.vercel.app/resume.pdf) &nbsp;&nbsp;·&nbsp;&nbsp; [**Portfolio ↗**](https://claryssmaepangasian-cv.vercel.app/)
+[**Hire Me ↗**](mailto:claryssmaep@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; [**View My Work ↘**](#user-content-selected-work) &nbsp;&nbsp;·&nbsp;&nbsp; [**Download Resume ↓**](https://claryssmaepangasian-cv.vercel.app/resume.pdf) &nbsp;&nbsp;·&nbsp;&nbsp; [**Portfolio ↗**](https://claryssmaepangasian-cv.vercel.app/)
  
 </div>
  
----
+<img src="./assets/marquee.svg" width="100%" alt="Full-Stack Development, 3 Major Projects, React and Firebase"/>
  
-<p align="center"><b>Full-Stack Development ✦ 3 Major Projects ✦ React &amp; Firebase ✦</b></p>
+<img src="./assets/about.svg" width="100%" alt="About Me"/>
  
----
- 
-<sub>ABOUT ME</sub>
- 
-## Hey there, I'm *Claryss Mae Pangasian*
+### Hey there, I'm *Claryss Mae Pangasian*
  
 A full-stack developer focused on building practical web applications with React, Firebase, Supabase, and PostgreSQL. I enjoy turning real operational problems into reliable, accessible, and easy-to-use systems.
  
@@ -48,9 +36,8 @@ A full-stack developer focused on building practical web applications with React
  
 <br>
  
-<sub>FEATURED PROJECTS</sub>
- 
-## Selected Work
+<img src="./assets/work.svg" width="100%" alt="Selected Work"/>
+<a name="selected-work"></a>
  
 ### [NEU MOA Monitoring ↗](https://gen-lang-client-0632857640.web.app/login)
 Monitors, maintains, and audits Memoranda of Agreement for New Era University, with `@neu.edu.ph` sign-in, role-based access, and change history.
@@ -69,26 +56,13 @@ Product management platform with role-based access, CRUD tools, authentication, 
  
 <br>
  
-<sub>SERVICES</sub>
+<img src="./assets/services.svg" width="100%" alt="How I Can Help Your Team"/>
  
-## How I Can Help Your Team
- 
-<table>
-<tr>
-<td width="50%" valign="top"><sub>01</sub><br><b>Full-Stack Development</b><br>Responsive web interfaces with secure APIs, authentication, and database integration.</td>
-<td width="50%" valign="top"><sub>02</sub><br><b>Software Engineering</b><br>Maintainable application logic, role-based access, data management, and audit trails.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><sub>03</sub><br><b>UI/UX Design</b><br>Wireframes and clear interfaces designed around users.</td>
-<td width="50%" valign="top"><sub>04</sub><br><b>Testing &amp; Support</b><br>Finding bugs, improving speed and keeping systems running.</td>
-</tr>
-</table>
+<img src="./assets/service-list.svg" width="100%" alt="Full-Stack Development, Software Engineering, UI/UX Design, Testing and Support"/>
  
 <br>
  
-<sub>BACKGROUND</sub>
- 
-## Experience & Education
+<img src="./assets/background.svg" width="100%" alt="Experience and Education"/>
  
 | | |
 |---|---|
@@ -105,9 +79,7 @@ Product management platform with role-based access, CRUD tools, authentication, 
  
 **Let's Work Together ✦ Let's Work Together ✦**
  
-<sub>CONTACT ME</sub>
- 
-## Start a Conversation
+<img src="./assets/contact.svg" width="100%" alt="Start a Conversation"/>
  
 Have a job opening or a project? Send me a message.<br>
 I'm looking for an **OJT / internship** as a Web or Full-Stack Developer.
